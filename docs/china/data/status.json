@@ -1,13 +1,13 @@
 {
- "at": "2026-12-07T21:49:32.382Z",
+ "at": "2026-12-08T20:21:39.384Z",
  "ok": true,
- "asOf": "2026-12-07",
+ "asOf": "2026-12-08",
  "message": "",
  "coverage": {
   "share": 0.99,
   "fresh": 297,
   "total": 300,
-  "newest": "2026-12-07"
+  "newest": "2026-12-08"
  },
  "sources": {
   "eastmoney": {
