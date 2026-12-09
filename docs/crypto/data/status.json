@@ -1,32 +1,32 @@
 {
- "at": "2026-12-08T13:32:36.056Z",
+ "at": "2026-12-09T15:14:38.617Z",
  "ok": true,
- "asOf": "2026-12-07",
+ "asOf": "2026-12-08",
  "message": "",
  "coverage": {
   "share": 0.97,
   "fresh": 97,
   "total": 100,
-  "newest": "2026-12-07"
+  "newest": "2026-12-08"
  },
  "sources": {
   "binance": {
-   "ok": 68,
-   "fail": 32,
+   "ok": 67,
+   "fail": 33,
    "off": false,
    "lastError": "HTTP 400"
-  },
-  "okx": {
-   "ok": 7,
-   "fail": 25,
-   "off": false,
-   "lastError": "Instrument ID, Instrument ID code, or Spread ID doesn't exist."
   },
   "yahoo": {
    "ok": 25,
    "fail": 3,
    "off": false,
    "lastError": "no data or blocked"
+  },
+  "okx": {
+   "ok": 8,
+   "fail": 25,
+   "off": false,
+   "lastError": "Instrument ID, Instrument ID code, or Spread ID doesn't exist."
   }
  }
 }
