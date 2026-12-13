@@ -4,7 +4,7 @@
   "name": "Bitcoin",
   "sector": "Crypto",
   "yahoo": "BTC-USD",
-  "cgPrice": 47912,
+  "cgPrice": 47749,
   "cgId": "bitcoin",
   "rank": 1
  },
@@ -13,7 +13,7 @@
   "name": "Ethereum",
   "sector": "Crypto",
   "yahoo": "ETH-USD",
-  "cgPrice": 1465.15,
+  "cgPrice": 1474.95,
   "cgId": "ethereum",
   "rank": 2
  },
@@ -22,7 +22,7 @@
   "name": "BNB",
   "sector": "Crypto",
   "yahoo": "BNB-USD",
-  "cgPrice": 450.71,
+  "cgPrice": 449.71,
   "cgId": "binancecoin",
   "rank": 5
  },
@@ -31,7 +31,7 @@
   "name": "XRP",
   "sector": "Crypto",
   "yahoo": "XRP-USD",
-  "cgPrice": 0.785001,
+  "cgPrice": 0.782042,
   "cgId": "ripple",
   "rank": 6
  },
@@ -40,7 +40,7 @@
   "name": "Solana",
   "sector": "Crypto",
   "yahoo": "SOL-USD",
-  "cgPrice": 57.82,
+  "cgPrice": 57.54,
   "cgId": "solana",
   "rank": 7
  },
@@ -49,7 +49,7 @@
   "name": "TRON",
   "sector": "Crypto",
   "yahoo": "TRX-USD",
-  "cgPrice": 0.272343,
+  "cgPrice": 0.276607,
   "cgId": "tron",
   "rank": 9
  },
@@ -58,7 +58,7 @@
   "name": "Hyperliquid",
   "sector": "Crypto",
   "yahoo": "HYPE-USD",
-  "cgPrice": 59.66,
+  "cgPrice": 61.29,
   "cgId": "hyperliquid",
   "rank": 10
  },
@@ -67,7 +67,7 @@
   "name": "Zcash",
   "sector": "Crypto",
   "yahoo": "ZEC-USD",
-  "cgPrice": 732.61,
+  "cgPrice": 723.79,
   "cgId": "zcash",
   "rank": 11
  },
@@ -76,7 +76,7 @@
   "name": "LEO Token",
   "sector": "Crypto",
   "yahoo": "LEO-USD",
-  "cgPrice": 9.33,
+  "cgPrice": 9.67,
   "cgId": "leo-token",
   "rank": 12
  },
@@ -85,7 +85,7 @@
   "name": "Dogecoin",
   "sector": "Crypto",
   "yahoo": "DOGE-USD",
-  "cgPrice": 0.0478422,
+  "cgPrice": 0.0480351,
   "cgId": "dogecoin",
   "rank": 13
  },
@@ -94,7 +94,7 @@
   "name": "Monero",
   "sector": "Crypto",
   "yahoo": "XMR-USD",
-  "cgPrice": 337.44,
+  "cgPrice": 341.56,
   "cgId": "monero",
   "rank": 15
  },
@@ -103,7 +103,7 @@
   "name": "WhiteBIT Coin",
   "sector": "Crypto",
   "yahoo": "WBT-USD",
-  "cgPrice": 49.37,
+  "cgPrice": 49.27,
   "cgId": "whitebit",
   "rank": 16
  },
@@ -112,7 +112,7 @@
   "name": "Chainlink",
   "sector": "Crypto",
   "yahoo": "LINK-USD",
-  "cgPrice": 7.19,
+  "cgPrice": 7.21,
   "cgId": "chainlink",
   "rank": 17
  },
@@ -121,16 +121,16 @@
   "name": "Cardano",
   "sector": "Crypto",
   "yahoo": "ADA-USD",
-  "cgPrice": 0.125072,
+  "cgPrice": 0.123547,
   "cgId": "cardano",
-  "rank": 18
+  "rank": 19
  },
  {
   "ticker": "XLM",
   "name": "Stellar",
   "sector": "Crypto",
   "yahoo": "XLM-USD",
-  "cgPrice": 0.123622,
+  "cgPrice": 0.122988,
   "cgId": "stellar",
   "rank": 20
  },
@@ -139,7 +139,7 @@
   "name": "Bitcoin Cash",
   "sector": "Crypto",
   "yahoo": "BCH-USD",
-  "cgPrice": 187.1,
+  "cgPrice": 186.93,
   "cgId": "bitcoin-cash",
   "rank": 22
  },
@@ -148,7 +148,7 @@
   "name": "NEAR Protocol",
   "sector": "Crypto",
   "yahoo": "NEAR-USD",
-  "cgPrice": 2.54,
+  "cgPrice": 2.51,
   "cgId": "near",
   "rank": 23
  },
@@ -157,7 +157,7 @@
   "name": "Bitway",
   "sector": "Crypto",
   "yahoo": "BTW-USD",
-  "cgPrice": 4.32,
+  "cgPrice": 4.43,
   "cgId": "bitway",
   "rank": 24
  },
@@ -166,7 +166,7 @@
   "name": "Litecoin",
   "sector": "Crypto",
   "yahoo": "LTC-USD",
-  "cgPrice": 39.4,
+  "cgPrice": 39.81,
   "cgId": "litecoin",
   "rank": 25
  },
@@ -175,7 +175,7 @@
   "name": "Canton",
   "sector": "Crypto",
   "yahoo": "CC-USD",
-  "cgPrice": 0.070193,
+  "cgPrice": 0.070114,
   "cgId": "canton-network",
   "rank": 28
  },
@@ -193,7 +193,7 @@
   "name": "Sui",
   "sector": "Crypto",
   "yahoo": "SUI-USD",
-  "cgPrice": 0.58424,
+  "cgPrice": 0.580948,
   "cgId": "sui",
   "rank": 33
  },
@@ -202,16 +202,16 @@
   "name": "Uniswap",
   "sector": "Crypto",
   "yahoo": "UNI-USD",
-  "cgPrice": 3.81,
+  "cgPrice": 3.95,
   "cgId": "uniswap",
-  "rank": 35
+  "rank": 34
  },
  {
   "ticker": "GRAM",
   "name": "Gram (prev. Toncoin)",
   "sector": "Crypto",
   "yahoo": "GRAM-USD",
-  "cgPrice": 0.771252,
+  "cgPrice": 0.771985,
   "cgId": "the-open-network",
   "rank": 36
  },
@@ -220,7 +220,7 @@
   "name": "Hedera",
   "sector": "Crypto",
   "yahoo": "HBAR-USD",
-  "cgPrice": 0.04723379,
+  "cgPrice": 0.0472718,
   "cgId": "hedera-hashgraph",
   "rank": 38
  },
@@ -229,7 +229,7 @@
   "name": "Shiba Inu",
   "sector": "Crypto",
   "yahoo": "SHIB-USD",
-  "cgPrice": 0.00000324,
+  "cgPrice": 0.00000326,
   "cgId": "shiba-inu",
   "rank": 41
  },
@@ -238,35 +238,35 @@
   "name": "OKB",
   "sector": "Crypto",
   "yahoo": "OKB-USD",
-  "cgPrice": 86.12,
+  "cgPrice": 85.98,
   "cgId": "okb",
   "rank": 42
- },
- {
-  "ticker": "CRO",
-  "name": "Cronos",
-  "sector": "Crypto",
-  "yahoo": "CRO-USD",
-  "cgPrice": 0.0339696,
-  "cgId": "crypto-com-chain",
-  "rank": 43
  },
  {
   "ticker": "TAO",
   "name": "Bittensor",
   "sector": "Crypto",
   "yahoo": "TAO-USD",
-  "cgPrice": 147.95,
+  "cgPrice": 147.99,
   "cgId": "bittensor",
-  "rank": 44
+  "rank": 43
  },
  {
   "ticker": "QNT",
   "name": "Quant",
   "sector": "Crypto",
   "yahoo": "QNT-USD",
-  "cgPrice": 113.51,
+  "cgPrice": 118.03,
   "cgId": "quant-network",
+  "rank": 44
+ },
+ {
+  "ticker": "CRO",
+  "name": "Cronos",
+  "sector": "Crypto",
+  "yahoo": "CRO-USD",
+  "cgPrice": 0.03271351,
+  "cgId": "crypto-com-chain",
   "rank": 46
  },
  {
@@ -274,7 +274,7 @@
   "name": "Pepe",
   "sector": "Crypto",
   "yahoo": "PEPE-USD",
-  "cgPrice": 0.00000365,
+  "cgPrice": 0.00000367,
   "cgId": "pepe",
   "rank": 49
  },
@@ -283,7 +283,7 @@
   "name": "Aave",
   "sector": "Crypto",
   "yahoo": "AAVE-USD",
-  "cgPrice": 88.96,
+  "cgPrice": 89.95,
   "cgId": "aave",
   "rank": 52
  },
@@ -292,44 +292,44 @@
   "name": "Ethena",
   "sector": "Crypto",
   "yahoo": "ENA-USD",
-  "cgPrice": 0.09943,
+  "cgPrice": 0.099509,
   "cgId": "ethena",
   "rank": 53
- },
- {
-  "ticker": "M",
-  "name": "MemeCore",
-  "sector": "Crypto",
-  "yahoo": "M-USD",
-  "cgPrice": 0.560916,
-  "cgId": "memecore",
-  "rank": 55
- },
- {
-  "ticker": "RAIN",
-  "name": "Rain",
-  "sector": "Crypto",
-  "yahoo": "RAIN-USD",
-  "cgPrice": 0.0017862,
-  "cgId": "rain",
-  "rank": 56
- },
- {
-  "ticker": "JST",
-  "name": "JUST",
-  "sector": "Crypto",
-  "yahoo": "JST-USD",
-  "cgPrice": 0.152536,
-  "cgId": "just",
-  "rank": 57
  },
  {
   "ticker": "PIEVERSE",
   "name": "Pieverse",
   "sector": "Crypto",
   "yahoo": "PIEVERSE-USD",
-  "cgPrice": 4.33,
+  "cgPrice": 4.83,
   "cgId": "pieverse",
+  "rank": 54
+ },
+ {
+  "ticker": "M",
+  "name": "MemeCore",
+  "sector": "Crypto",
+  "yahoo": "M-USD",
+  "cgPrice": 0.560635,
+  "cgId": "memecore",
+  "rank": 56
+ },
+ {
+  "ticker": "RAIN",
+  "name": "Rain",
+  "sector": "Crypto",
+  "yahoo": "RAIN-USD",
+  "cgPrice": 0.00176317,
+  "cgId": "rain",
+  "rank": 57
+ },
+ {
+  "ticker": "JST",
+  "name": "JUST",
+  "sector": "Crypto",
+  "yahoo": "JST-USD",
+  "cgPrice": 0.155466,
+  "cgId": "just",
   "rank": 58
  },
  {
@@ -337,7 +337,7 @@
   "name": "HTX DAO",
   "sector": "Crypto",
   "yahoo": "HTX-USD",
-  "cgPrice": 0.00000131,
+  "cgPrice": 0.00000132,
   "cgId": "htx-dao",
   "rank": 59
  },
@@ -346,35 +346,35 @@
   "name": "Venice Token",
   "sector": "Crypto",
   "yahoo": "VVV-USD",
-  "cgPrice": 22.26,
+  "cgPrice": 23.1,
   "cgId": "venice-token",
-  "rank": 61
+  "rank": 60
  },
  {
   "ticker": "ONDO",
   "name": "Ondo",
   "sector": "Crypto",
   "yahoo": "ONDO-USD",
-  "cgPrice": 0.216597,
+  "cgPrice": 0.213364,
   "cgId": "ondo-finance",
   "rank": 62
- },
- {
-  "ticker": "ASTER",
-  "name": "Aster",
-  "sector": "Crypto",
-  "yahoo": "ASTER-USD",
-  "cgPrice": 0.396088,
-  "cgId": "aster-2",
-  "rank": 63
  },
  {
   "ticker": "SKY",
   "name": "Sky",
   "sector": "Crypto",
   "yahoo": "SKY-USD",
-  "cgPrice": 0.04095417,
+  "cgPrice": 0.04296509,
   "cgId": "sky",
+  "rank": 63
+ },
+ {
+  "ticker": "ASTER",
+  "name": "Aster",
+  "sector": "Crypto",
+  "yahoo": "ASTER-USD",
+  "cgPrice": 0.391163,
+  "cgId": "aster-2",
   "rank": 64
  },
  {
@@ -382,7 +382,7 @@
   "name": "Polkadot",
   "sector": "Crypto",
   "yahoo": "DOT-USD",
-  "cgPrice": 0.542212,
+  "cgPrice": 0.548291,
   "cgId": "polkadot",
   "rank": 65
  },
@@ -391,7 +391,7 @@
   "name": "Morpho",
   "sector": "Crypto",
   "yahoo": "MORPHO-USD",
-  "cgPrice": 1.29,
+  "cgPrice": 1.32,
   "cgId": "morpho",
   "rank": 66
  },
@@ -400,7 +400,7 @@
   "name": "Bitget Token",
   "sector": "Crypto",
   "yahoo": "BGB-USD",
-  "cgPrice": 1.28,
+  "cgPrice": 1.26,
   "cgId": "bitget-token",
   "rank": 67
  },
@@ -409,35 +409,35 @@
   "name": "Algorand",
   "sector": "Crypto",
   "yahoo": "ALGO-USD",
-  "cgPrice": 0.096744,
+  "cgPrice": 0.093743,
   "cgId": "algorand",
   "rank": 68
- },
- {
-  "ticker": "ICP",
-  "name": "Internet Computer",
-  "sector": "Crypto",
-  "yahoo": "ICP-USD",
-  "cgPrice": 1.51,
-  "cgId": "internet-computer",
-  "rank": 69
  },
  {
   "ticker": "PUMP",
   "name": "Pump.fun",
   "sector": "Crypto",
   "yahoo": "PUMP-USD",
-  "cgPrice": 0.00235125,
+  "cgPrice": 0.00240504,
   "cgId": "pump-fun",
+  "rank": 69
+ },
+ {
+  "ticker": "ICP",
+  "name": "Internet Computer",
+  "sector": "Crypto",
+  "yahoo": "ICP-USD",
+  "cgPrice": 1.5,
+  "cgId": "internet-computer",
   "rank": 70
  },
  {
-  "ticker": "MNT",
-  "name": "Mantle",
+  "ticker": "ETC",
+  "name": "Ethereum Classic",
   "sector": "Crypto",
-  "yahoo": "MNT-USD",
-  "cgPrice": 0.23709,
-  "cgId": "mantle",
+  "yahoo": "ETC-USD",
+  "cgPrice": 5.07,
+  "cgId": "ethereum-classic",
   "rank": 71
  },
  {
@@ -445,17 +445,17 @@
   "name": "Worldcoin",
   "sector": "Crypto",
   "yahoo": "WLD-USD",
-  "cgPrice": 0.201873,
+  "cgPrice": 0.206889,
   "cgId": "worldcoin-wld",
   "rank": 72
  },
  {
-  "ticker": "ETC",
-  "name": "Ethereum Classic",
+  "ticker": "MNT",
+  "name": "Mantle",
   "sector": "Crypto",
-  "yahoo": "ETC-USD",
-  "cgPrice": 4.64,
-  "cgId": "ethereum-classic",
+  "yahoo": "MNT-USD",
+  "cgPrice": 0.226162,
+  "cgId": "mantle",
   "rank": 74
  },
  {
@@ -463,160 +463,160 @@
   "name": "Gate",
   "sector": "Crypto",
   "yahoo": "GT-USD",
-  "cgPrice": 6.23,
+  "cgPrice": 6.14,
   "cgId": "gatechain-token",
   "rank": 75
- },
- {
-  "ticker": "ARB",
-  "name": "Arbitrum",
-  "sector": "Crypto",
-  "yahoo": "ARB-USD",
-  "cgPrice": 0.098602,
-  "cgId": "arbitrum",
-  "rank": 78
- },
- {
-  "ticker": "PEARL",
-  "name": "Pearl",
-  "sector": "Crypto",
-  "yahoo": "PEARL-USD",
-  "cgPrice": 1.64,
-  "cgId": "pearl-2",
-  "rank": 79
- },
- {
-  "ticker": "POL",
-  "name": "POL (ex-MATIC)",
-  "sector": "Crypto",
-  "yahoo": "POL-USD",
-  "cgPrice": 0.062372,
-  "cgId": "polygon-ecosystem-token",
-  "rank": 80
- },
- {
-  "ticker": "NIGHT",
-  "name": "Midnight",
-  "sector": "Crypto",
-  "yahoo": "NIGHT-USD",
-  "cgPrice": 0.03918473,
-  "cgId": "midnight-3",
-  "rank": 81
- },
- {
-  "ticker": "JUP",
-  "name": "Jupiter",
-  "sector": "Crypto",
-  "yahoo": "JUP-USD",
-  "cgPrice": 0.194401,
-  "cgId": "jupiter-exchange-solana",
-  "rank": 82
- },
- {
-  "ticker": "KAS",
-  "name": "Kaspa",
-  "sector": "Crypto",
-  "yahoo": "KAS-USD",
-  "cgPrice": 0.02295634,
-  "cgId": "kaspa",
-  "rank": 83
  },
  {
   "ticker": "PI",
   "name": "Pi Network",
   "sector": "Crypto",
   "yahoo": "PI-USD",
-  "cgPrice": 0.054213,
+  "cgPrice": 0.062103,
   "cgId": "pi-network",
-  "rank": 84
+  "rank": 77
  },
  {
-  "ticker": "RENDER",
-  "name": "Render",
+  "ticker": "ARB",
+  "name": "Arbitrum",
   "sector": "Crypto",
-  "yahoo": "RENDER-USD",
-  "cgPrice": 1.07,
-  "cgId": "render-token",
-  "rank": 86
+  "yahoo": "ARB-USD",
+  "cgPrice": 0.098941,
+  "cgId": "arbitrum",
+  "rank": 79
+ },
+ {
+  "ticker": "KAS",
+  "name": "Kaspa",
+  "sector": "Crypto",
+  "yahoo": "KAS-USD",
+  "cgPrice": 0.02464391,
+  "cgId": "kaspa",
+  "rank": 80
+ },
+ {
+  "ticker": "JUP",
+  "name": "Jupiter",
+  "sector": "Crypto",
+  "yahoo": "JUP-USD",
+  "cgPrice": 0.200174,
+  "cgId": "jupiter-exchange-solana",
+  "rank": 81
+ },
+ {
+  "ticker": "PEARL",
+  "name": "Pearl",
+  "sector": "Crypto",
+  "yahoo": "PEARL-USD",
+  "cgPrice": 1.62,
+  "cgId": "pearl-2",
+  "rank": 82
+ },
+ {
+  "ticker": "POL",
+  "name": "POL (ex-MATIC)",
+  "sector": "Crypto",
+  "yahoo": "POL-USD",
+  "cgPrice": 0.061675,
+  "cgId": "polygon-ecosystem-token",
+  "rank": 83
+ },
+ {
+  "ticker": "NIGHT",
+  "name": "Midnight",
+  "sector": "Crypto",
+  "yahoo": "NIGHT-USD",
+  "cgPrice": 0.03845553,
+  "cgId": "midnight-3",
+  "rank": 84
  },
  {
   "ticker": "KCS",
   "name": "KuCoin",
   "sector": "Crypto",
   "yahoo": "KCS-USD",
-  "cgPrice": 4.09,
+  "cgPrice": 4.34,
   "cgId": "kucoin-shares",
-  "rank": 87
+  "rank": 86
  },
  {
-  "ticker": "ATOM",
-  "name": "Cosmos Hub",
+  "ticker": "RENDER",
+  "name": "Render",
   "sector": "Crypto",
-  "yahoo": "ATOM-USD",
-  "cgPrice": 1.007,
-  "cgId": "cosmos",
-  "rank": 88
+  "yahoo": "RENDER-USD",
+  "cgPrice": 1.053,
+  "cgId": "render-token",
+  "rank": 87
  },
  {
   "ticker": "BDX",
   "name": "Beldex",
   "sector": "Crypto",
   "yahoo": "BDX-USD",
-  "cgPrice": 0.068655,
+  "cgPrice": 0.071614,
   "cgId": "beldex",
-  "rank": 89
+  "rank": 88
  },
  {
-  "ticker": "NEXO",
-  "name": "NEXO",
+  "ticker": "ATOM",
+  "name": "Cosmos Hub",
   "sector": "Crypto",
-  "yahoo": "NEXO-USD",
-  "cgPrice": 0.534141,
-  "cgId": "nexo",
-  "rank": 91
+  "yahoo": "ATOM-USD",
+  "cgPrice": 0.980176,
+  "cgId": "cosmos",
+  "rank": 89
  },
  {
   "ticker": "LIT",
   "name": "Lighter",
   "sector": "Crypto",
   "yahoo": "LIT-USD",
-  "cgPrice": 1.98,
+  "cgPrice": 2.1,
   "cgId": "lighter",
+  "rank": 91
+ },
+ {
+  "ticker": "NEXO",
+  "name": "NEXO",
+  "sector": "Crypto",
+  "yahoo": "NEXO-USD",
+  "cgPrice": 0.521997,
+  "cgId": "nexo",
   "rank": 93
- },
- {
-  "ticker": "INJ",
-  "name": "Injective",
-  "sector": "Crypto",
-  "yahoo": "INJ-USD",
-  "cgPrice": 4.9,
-  "cgId": "injective-protocol",
-  "rank": 95
- },
- {
-  "ticker": "XDC",
-  "name": "XDC Network",
-  "sector": "Crypto",
-  "yahoo": "XDC-USD",
-  "cgPrice": 0.0241867,
-  "cgId": "xdce-crowd-sale",
-  "rank": 97
  },
  {
   "ticker": "CAKE",
   "name": "PancakeSwap",
   "sector": "Crypto",
   "yahoo": "CAKE-USD",
-  "cgPrice": 1.37,
+  "cgPrice": 1.4,
   "cgId": "pancakeswap-token",
-  "rank": 99
+  "rank": 94
+ },
+ {
+  "ticker": "INJ",
+  "name": "Injective",
+  "sector": "Crypto",
+  "yahoo": "INJ-USD",
+  "cgPrice": 4.82,
+  "cgId": "injective-protocol",
+  "rank": 97
+ },
+ {
+  "ticker": "XDC",
+  "name": "XDC Network",
+  "sector": "Crypto",
+  "yahoo": "XDC-USD",
+  "cgPrice": 0.02391391,
+  "cgId": "xdce-crowd-sale",
+  "rank": 98
  },
  {
   "ticker": "ZRO",
   "name": "LayerZero",
   "sector": "Crypto",
   "yahoo": "ZRO-USD",
-  "cgPrice": 0.656036,
+  "cgPrice": 0.63715,
   "cgId": "layerzero",
   "rank": 100
  },
@@ -625,7 +625,7 @@
   "name": "Provenance Blockchain",
   "sector": "Crypto",
   "yahoo": "HASH-USD",
-  "cgPrice": 0.00647846,
+  "cgPrice": 0.00618423,
   "cgId": "hash-2",
   "rank": 101
  },
@@ -634,7 +634,7 @@
   "name": "Flare",
   "sector": "Crypto",
   "yahoo": "FLR-USD",
-  "cgPrice": 0.00431066,
+  "cgPrice": 0.00429036,
   "cgId": "flare-networks",
   "rank": 102
  },
@@ -643,7 +643,7 @@
   "name": "Stacks",
   "sector": "Crypto",
   "yahoo": "STX-USD",
-  "cgPrice": 0.200224,
+  "cgPrice": 0.196885,
   "cgId": "blockstack",
   "rank": 103
  },
@@ -652,7 +652,7 @@
   "name": "Dash",
   "sector": "Crypto",
   "yahoo": "DASH-USD",
-  "cgPrice": 28.5,
+  "cgPrice": 28.44,
   "cgId": "dash",
   "rank": 104
  },
@@ -661,7 +661,7 @@
   "name": "BitTorrent",
   "sector": "Crypto",
   "yahoo": "BTT-USD",
-  "cgPrice": 3.64605e-7,
+  "cgPrice": 3.77282e-7,
   "cgId": "bittorrent",
   "rank": 105
  },
@@ -670,26 +670,26 @@
   "name": "Ether.fi",
   "sector": "Crypto",
   "yahoo": "ETHFI-USD",
-  "cgPrice": 0.34325,
+  "cgPrice": 0.351328,
   "cgId": "ether-fi",
   "rank": 106
- },
- {
-  "ticker": "VET",
-  "name": "VeChain",
-  "sector": "Crypto",
-  "yahoo": "VET-USD",
-  "cgPrice": 0.00395273,
-  "cgId": "vechain",
-  "rank": 107
  },
  {
   "ticker": "FIL",
   "name": "Filecoin",
   "sector": "Crypto",
   "yahoo": "FIL-USD",
-  "cgPrice": 0.393558,
+  "cgPrice": 0.400988,
   "cgId": "filecoin",
+  "rank": 107
+ },
+ {
+  "ticker": "VET",
+  "name": "VeChain",
+  "sector": "Crypto",
+  "yahoo": "VET-USD",
+  "cgPrice": 0.00397018,
+  "cgId": "vechain",
   "rank": 108
  },
  {
@@ -697,16 +697,16 @@
   "name": "Pyth Network",
   "sector": "Crypto",
   "yahoo": "PYTH-USD",
-  "cgPrice": 0.04130859,
+  "cgPrice": 0.04125825,
   "cgId": "pyth-network",
-  "rank": 110
+  "rank": 109
  },
  {
   "ticker": "DRV",
   "name": "Derive",
   "sector": "Crypto",
   "yahoo": "DRV-USD",
-  "cgPrice": 0.294421,
+  "cgPrice": 0.300308,
   "cgId": "derive",
   "rank": 111
  },
@@ -715,35 +715,35 @@
   "name": "Ape and Pepe",
   "sector": "Crypto",
   "yahoo": "APEPE-USD",
-  "cgPrice": 0.00000148,
+  "cgPrice": 0.00000143,
   "cgId": "ape-and-pepe",
   "rank": 113
- },
- {
-  "ticker": "RAY",
-  "name": "Raydium",
-  "sector": "Crypto",
-  "yahoo": "RAY-USD",
-  "cgPrice": 1.12,
-  "cgId": "raydium",
-  "rank": 114
  },
  {
   "ticker": "STRK",
   "name": "Starknet",
   "sector": "Crypto",
   "yahoo": "STRK-USD",
-  "cgPrice": 0.03821501,
+  "cgPrice": 0.03799279,
   "cgId": "starknet",
-  "rank": 115
+  "rank": 114
  },
  {
   "ticker": "APT",
   "name": "Aptos",
   "sector": "Crypto",
   "yahoo": "APT-USD",
-  "cgPrice": 0.338794,
+  "cgPrice": 0.333793,
   "cgId": "aptos",
+  "rank": 115
+ },
+ {
+  "ticker": "RAY",
+  "name": "Raydium",
+  "sector": "Crypto",
+  "yahoo": "RAY-USD",
+  "cgPrice": 1.098,
+  "cgId": "raydium",
   "rank": 116
  },
  {
@@ -751,7 +751,7 @@
   "name": "Bitcoin SV",
   "sector": "Crypto",
   "yahoo": "BSV-USD",
-  "cgPrice": 14.33,
+  "cgPrice": 14.55,
   "cgId": "bitcoin-cash-sv",
   "rank": 117
  },
@@ -760,7 +760,7 @@
   "name": "Aero",
   "sector": "Crypto",
   "yahoo": "AERO-USD",
-  "cgPrice": 0.34176,
+  "cgPrice": 0.340665,
   "cgId": "aero",
   "rank": 119
  },
@@ -769,7 +769,7 @@
   "name": "apxUSD",
   "sector": "Crypto",
   "yahoo": "APXUSD-USD",
-  "cgPrice": 0.920688,
+  "cgPrice": 0.925176,
   "cgId": "apxusd",
   "rank": 120
  },
@@ -778,27 +778,9 @@
   "name": "Sun Token",
   "sector": "Crypto",
   "yahoo": "SUN-USD",
-  "cgPrice": 0.01306453,
+  "cgPrice": 0.01320091,
   "cgId": "sun-token",
   "rank": 122
- },
- {
-  "ticker": "STABLE",
-  "name": "​​Stable",
-  "sector": "Crypto",
-  "yahoo": "STABLE-USD",
-  "cgPrice": 0.01355052,
-  "cgId": "stable-2",
-  "rank": 124
- },
- {
-  "ticker": "GRASS",
-  "name": "Grass",
-  "sector": "Crypto",
-  "yahoo": "GRASS-USD",
-  "cgPrice": 0.331834,
-  "cgId": "grass",
-  "rank": 125
  },
  {
   "ticker": "MGLO",
@@ -807,24 +789,42 @@
   "yahoo": "MGLO-USD",
   "cgPrice": 1.017,
   "cgId": "midas-fasanara-global-open",
-  "rank": 126
+  "rank": 124
+ },
+ {
+  "ticker": "STABLE",
+  "name": "​​Stable",
+  "sector": "Crypto",
+  "yahoo": "STABLE-USD",
+  "cgPrice": 0.01342443,
+  "cgId": "stable-2",
+  "rank": 125
  },
  {
   "ticker": "TRUMP",
   "name": "Official Trump",
   "sector": "Crypto",
   "yahoo": "TRUMP-USD",
-  "cgPrice": 0.739326,
+  "cgPrice": 0.737422,
   "cgId": "official-trump",
-  "rank": 127
+  "rank": 126
  },
  {
   "ticker": "TIA",
   "name": "Celestia",
   "sector": "Crypto",
   "yahoo": "TIA-USD",
-  "cgPrice": 0.238814,
+  "cgPrice": 0.234356,
   "cgId": "celestia",
+  "rank": 127
+ },
+ {
+  "ticker": "GRASS",
+  "name": "Grass",
+  "sector": "Crypto",
+  "yahoo": "GRASS-USD",
+  "cgPrice": 0.31086,
+  "cgId": "grass",
   "rank": 128
  },
  {
@@ -832,7 +832,7 @@
   "name": "SPX6900",
   "sector": "Crypto",
   "yahoo": "SPX-USD",
-  "cgPrice": 0.236091,
+  "cgPrice": 0.237114,
   "cgId": "spx6900",
   "rank": 130
  },
@@ -841,16 +841,16 @@
   "name": "Olympus",
   "sector": "Crypto",
   "yahoo": "OHM-USD",
-  "cgPrice": 14.64,
+  "cgPrice": 14.66,
   "cgId": "olympus",
-  "rank": 132
+  "rank": 131
  },
  {
   "ticker": "LUNC",
   "name": "Terra Luna Classic",
   "sector": "Crypto",
   "yahoo": "LUNC-USD",
-  "cgPrice": 0.00003864,
+  "cgPrice": 0.00003849,
   "cgId": "terra-luna",
   "rank": 134
  },
@@ -859,44 +859,44 @@
   "name": "BTSE Token",
   "sector": "Crypto",
   "yahoo": "BTSE-USD",
-  "cgPrice": 1.29,
+  "cgPrice": 1.3,
   "cgId": "btse-token",
   "rank": 135
- },
- {
-  "ticker": "BEAM",
-  "name": "Beam",
-  "sector": "Crypto",
-  "yahoo": "BEAM-USD",
-  "cgPrice": 0.00358839,
-  "cgId": "beam-2",
-  "rank": 136
  },
  {
   "ticker": "XTZ",
   "name": "Tezos",
   "sector": "Crypto",
   "yahoo": "XTZ-USD",
-  "cgPrice": 0.186759,
+  "cgPrice": 0.18905,
   "cgId": "tezos",
-  "rank": 138
+  "rank": 136
  },
  {
-  "ticker": "CRV",
-  "name": "Curve DAO",
+  "ticker": "BEAM",
+  "name": "Beam",
   "sector": "Crypto",
-  "yahoo": "CRV-USD",
-  "cgPrice": 0.1276,
-  "cgId": "curve-dao-token",
-  "rank": 139
+  "yahoo": "BEAM-USD",
+  "cgPrice": 0.00362485,
+  "cgId": "beam-2",
+  "rank": 137
  },
  {
   "ticker": "PENGU",
   "name": "Pudgy Penguins",
   "sector": "Crypto",
   "yahoo": "PENGU-USD",
-  "cgPrice": 0.00322249,
+  "cgPrice": 0.00323983,
   "cgId": "pudgy-penguins",
-  "rank": 141
+  "rank": 139
+ },
+ {
+  "ticker": "OZO",
+  "name": "Ozone Chain",
+  "sector": "Crypto",
+  "yahoo": "OZO-USD",
+  "cgPrice": 0.209951,
+  "cgId": "ozone-chain",
+  "rank": 140
  }
 ]
