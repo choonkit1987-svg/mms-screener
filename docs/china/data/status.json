@@ -1,32 +1,26 @@
 {
- "at": "2026-12-21T17:53:07.637Z",
+ "at": "2026-12-22T15:51:04.126Z",
  "ok": true,
- "asOf": "2026-12-18",
+ "asOf": "2026-12-22",
  "message": "",
  "coverage": {
   "share": 0.99,
   "fresh": 297,
   "total": 300,
-  "newest": "2026-12-18"
+  "newest": "2026-12-22"
  },
  "sources": {
   "eastmoney": {
-   "ok": 0,
-   "fail": 8,
+   "ok": 142,
+   "fail": 12,
    "off": true,
    "lastError": "fetch failed"
   },
   "tencent": {
-   "ok": 0,
-   "fail": 10,
-   "off": true,
-   "lastError": "HTTP 501"
-  },
-  "yahoo": {
-   "ok": 298,
-   "fail": 3,
+   "ok": 159,
+   "fail": 0,
    "off": false,
-   "lastError": "HTTP 404"
+   "lastError": ""
   }
  }
 }
