@@ -1,0 +1,46 @@
+name: Options scan
+
+on:
+  schedule:
+    # 19:37 UTC Monday-Friday = during US trading hours (live bid/ask quotes)
+    - cron: "37 19 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      ticker:
+        description: "One US ticker to analyse now (leave empty to scan the whole list)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: options-${{ github.event.inputs.ticker || 'all' }}
+  cancel-in-progress: false
+
+jobs:
+  options:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Run the options agent
+        env:
+          OPT_TICKER: ${{ github.event.inputs.ticker }}
+        run: |
+          node test/options.test.js
+          node src/run-options.js
+          node src/build.js
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name  "mms-screener-bot"
+          git config user.email "mms-screener-bot@users.noreply.github.com"
+          git add docs data
+          git diff --cached --quiet || git commit -m "Options ${OPT_TICKER:-scan} $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+        env:
+          OPT_TICKER: ${{ github.event.inputs.ticker }}
