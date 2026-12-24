@@ -48,4 +48,12 @@ for (const dir of ['nasdaq', 'dow']) {
     fs.writeFileSync(path.join(root, 'dist/agents-snapshot.html'), deskBody.slice(0, deskBody.indexOf('<script>')) + emb + deskBody.slice(deskBody.indexOf('<script>')));
   }
 }
-console.log('built docs/{,bursa/,china/,watch/,crypto/,agents/}index.html, nasdaq/ and dow/ redirects, and snapshots');
+// Options page (docs/options/)
+{
+  const ob = fs.readFileSync(path.join(root, 'src/options/dashboard.html'), 'utf8');
+  const [ot, orest] = [ob.slice(0, ob.indexOf('</title>') + 8), ob.slice(ob.indexOf('</title>') + 8)];
+  const oEnd = orest.indexOf('</style>') + 8;
+  fs.mkdirSync(path.join(root, 'docs/options/data'), { recursive: true });
+  fs.writeFileSync(path.join(root, 'docs/options/index.html'), `${head}${ot}${orest.slice(0, oEnd)}</head><body>${orest.slice(oEnd)}</body></html>\n`);
+}
+console.log('built docs/{,bursa/,china/,watch/,crypto/,agents/,options/}index.html, nasdaq/ and dow/ redirects, and snapshots');

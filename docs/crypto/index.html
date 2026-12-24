@@ -217,7 +217,7 @@ details.wltok ol{font-size:13px;margin:6px 0 8px;padding-left:18px}
 <div class="wrap">
   <header class="top">
     <div>
-      <nav class="nav" id="nav" aria-label="Markets"><a data-m="stocks" href="#">US Stocks</a><a data-m="bursa" href="#">Bursa Malaysia</a><a data-m="china" href="#">China A-shares</a><a data-m="crypto" href="#">Crypto</a><a data-m="watch" href="#">My watchlist</a><a id="desklink" class="desk" href="#">Agent Desk →</a></nav>
+      <nav class="nav" id="nav" aria-label="Markets"><a data-m="stocks" href="#">US Stocks</a><a data-m="bursa" href="#">Bursa Malaysia</a><a data-m="china" href="#">China A-shares</a><a data-m="crypto" href="#">Crypto</a><a data-m="watch" href="#">My watchlist</a><a id="desklink" class="desk" href="#">Agent Desk →</a><a id="optlink" class="desk" href="#" hidden>Options →</a></nav>
       <div class="label">Market Maker Strategy · multi-agent scan</div>
       <h1>MMS <span id="h1b">Screener</span></h1>
       <p id="intro">Every trading day the agents scan the market on the daily chart and pick the 5 strongest Stage 2 buy setups and the 5 strongest Stage 4 short setups, using the course rules for stage, contraction, volume and buy/sell triggers.</p>
@@ -506,7 +506,7 @@ function site(d){
     h.querySelectorAll('.lkpick').forEach(b=>b.addEventListener('click',()=>{$('#lkq').value=b.dataset.t;analyse(b.dataset.t)}));}).catch(()=>{});
   const nav=$('#nav');
   if(!NAV_BASE){nav.hidden=true;}else{
-    const dl=$('#desklink');if(dl)dl.href=NAV_BASE+'agents/'+(d.market==='crypto'?'#m=crypto':'#m=us');nav.querySelectorAll('a[data-m]').forEach(a=>{const m=a.dataset.m;a.href=NAV_BASE+MK[m].dir;if(m===(['nasdaq','dow'].includes(d.market)||!MK[d.market]?'stocks':d.market))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
+    const dl=$('#desklink');if(dl)dl.href=NAV_BASE+'agents/'+(d.market==='crypto'?'#m=crypto':'#m=us');const ol=$('#optlink');if(ol){ol.hidden=!NAV_BASE||d.market==='crypto'||d.market==='bursa'||d.market==='china';ol.href=NAV_BASE+'options/';}nav.querySelectorAll('a[data-m]').forEach(a=>{const m=a.dataset.m;a.href=NAV_BASE+MK[m].dir;if(m===(['nasdaq','dow'].includes(d.market)||!MK[d.market]?'stocks':d.market))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   }
 }
 const SCSTAT={waiting:'Waiting for entry',open:'Open',target:'Target hit',stop:'Stopped out',breakeven:'Breakeven',expired:'Not triggered',timeout:'Closed after 40 days'};

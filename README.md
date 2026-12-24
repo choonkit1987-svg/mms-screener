@@ -199,6 +199,22 @@ Files: `src/desk/` (agents, indicators, forecast model, SEC decoder, page),
 (daily output), `.github/workflows/desk-train.yml` (weekly training).
 Test: `node test/desk.test.js`.
 
+## Options page (`docs/options/`)
+
+For every US stock in the daily list (S&P 500, Nasdaq-100, Dow 30 and your watchlist) the options agent shows:
+
+- **Implied volatility (IV)**: solved from each option's mid price with Black-Scholes. It is shown next to the stock's actual 20-day and 60-day volatility and its **IV rank**, which needs 20 daily readings before it appears.
+- **Expected move**: the 2-week move implied by option prices, plus the at-the-money straddle price.
+- **Market signals**: the put/call ratio and the next earnings date, flagged when it falls before expiry.
+- **A suggested contract** from the stock's MMS setup (first) or its Agent Desk 2-week call:
+  - When options are cheap: buy a call or put with delta about 0.6, about 40 days to expiry.
+  - When options are expensive or earnings fall before expiry: a spread that sells the strike at the target.
+  - Each idea shows cost, break-even, market-implied chances, the value at the MMS/Desk target and stop, and a payoff chart.
+
+Type any US ticker to analyse it. Stocks outside the list are analysed on GitHub by the **Options scan** workflow. The page starts it with the GitHub token saved on the My watchlist page, which needs Actions: Read and write. A Black-Scholes calculator works for any numbers.
+
+Data comes from Yahoo Finance option chains, free and delayed. The workflow runs at 19:37 UTC on weekdays, during US trading hours, because outside them Yahoo shows no bid or ask prices. Cboe's free feed now blocks automated requests. The analysis is not advice: options can lose everything paid for them.
+
 ## Run it on your own computer
 
 Needs Node.js 18 or newer, no packages to install.

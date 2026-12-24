@@ -1,0 +1,352 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>MMS Options</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#F2F4F1;--surface:#FFFFFF;--ink:#15201C;--muted:#5D6A64;--rule:#D6DDD8;--soft:#E8EDE9;
+  --accent:#0E6B66;--accent-soft:#D5EAE7;--up:#1E7F46;--up-soft:#DDF0E3;--down:#B8322A;--down-soft:#F6DEDB;--warn:#9A6A12;--warn-soft:#F4E9CF;
+  --display:"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif;--body:"IBM Plex Sans",-apple-system,"Segoe UI",Roboto,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0D1311;--surface:#141C19;--ink:#E2E9E5;--muted:#93A19A;--rule:#26322D;--soft:#1B2521;--accent:#4FC2B8;--accent-soft:#16332F;--up:#4CC47E;--up-soft:#143020;--down:#F0766C;--down-soft:#3A1917;--warn:#E0B458;--warn-soft:#352A12;}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0D1311;--surface:#141C19;--ink:#E2E9E5;--muted:#93A19A;--rule:#26322D;--soft:#1B2521;--accent:#4FC2B8;--accent-soft:#16332F;--up:#4CC47E;--up-soft:#143020;--down:#F0766C;--down-soft:#3A1917;--warn:#E0B458;--warn-soft:#352A12;}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 var(--body);margin:0}
+.wrap{max-width:1320px;margin:0 auto;padding:24px 20px 56px;display:flex;flex-direction:column;gap:22px}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.label{font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:600}
+a{color:var(--accent)}
+.top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;border-bottom:2px solid var(--ink);padding-bottom:14px}
+.top h1{font-size:34px;font-weight:700;line-height:1}.top h1 span{color:var(--accent)}
+.top p{margin:6px 0 0;color:var(--muted);max-width:72ch}
+.nav{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:10px}
+.nav a{font-size:13px;font-weight:600;text-decoration:none;padding:4px 12px;border-radius:999px;border:1px solid var(--rule);color:var(--muted)}
+.nav [aria-current=page]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.asof{text-align:right}.asof .date{font-family:var(--mono);font-size:22px}
+.panel{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.phead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.phead h2{font-size:22px}.phead small{color:var(--muted)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.tiles>div{border:1px solid var(--rule);border-radius:8px;padding:9px 12px;display:flex;flex-direction:column;gap:2px;background:var(--bg);min-width:0}
+.tiles .v{font-family:var(--mono);font-size:19px}
+.note{font-size:13px;color:var(--muted);margin:0}
+.warnbox{border:1px solid var(--warn);background:var(--warn-soft);border-radius:8px;padding:10px 14px;font-size:13.5px}
+.okbox{border:1px solid var(--accent);background:var(--accent-soft);border-radius:8px;padding:10px 14px;font-size:13.5px}
+form.lk{display:flex;gap:8px;flex-wrap:wrap}
+input,select{font:inherit;font-size:15px;padding:8px 11px;border:1px solid var(--rule);border-radius:7px;background:var(--bg);color:var(--ink);min-width:0}
+input:focus,select:focus{outline:2px solid var(--accent);outline-offset:1px}
+button{font:inherit;font-size:14px;font-weight:600;padding:8px 16px;border-radius:7px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer}
+button.btn2{background:none;color:var(--accent)}
+button:disabled{opacity:.6;cursor:wait}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{font-size:13px;padding:4px 12px;border-radius:999px;border:1px solid var(--rule);background:none;color:var(--muted)}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--rule);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:7px 10px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
+th{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;background:var(--soft);position:sticky;top:0}
+th.s{cursor:pointer;user-select:none}th.s:hover{color:var(--ink)}
+td:first-child,th:first-child{text-align:left}
+tbody tr.row{cursor:pointer}tbody tr.row:hover{background:var(--soft)}
+td.n{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.tk{font-weight:700}.sub{color:var(--muted);font-size:12px;max-width:180px;overflow:hidden;text-overflow:ellipsis;display:block}
+.up{color:var(--up)}.down{color:var(--down)}.warn{color:var(--warn)}.mut{color:var(--muted)}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:1px 9px;border-radius:999px;border:1px solid var(--rule)}
+.pill.up{background:var(--up-soft);border-color:transparent}.pill.down{background:var(--down-soft);border-color:transparent}.pill.warn{background:var(--warn-soft);border-color:transparent}
+.idea{border-radius:8px;padding:12px 14px;border-left:4px solid var(--rule);background:var(--bg);display:flex;flex-direction:column;gap:8px}
+.idea.up{border-color:var(--up);background:var(--up-soft)}.idea.down{border-color:var(--down);background:var(--down-soft)}
+.idea h3{font-size:21px}
+.idea ul{margin:0;padding-left:18px;font-size:13.5px}
+.cols{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:18px;align-items:start}
+.chain td.k{text-align:center;font-weight:700;background:var(--soft)}
+.chain tr.atm td{border-top:2px solid var(--accent)}
+.chain td.hl{outline:2px solid var(--accent);outline-offset:-2px}
+.chain td.itm{background:var(--accent-soft)}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
+.calc label{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--muted);font-weight:600}
+.calc input,.calc select{width:100%}
+svg text{font-family:var(--body);font-size:11px;fill:var(--muted)}
+details summary{cursor:pointer;font-weight:600;color:var(--accent)}
+.formula{font-family:var(--mono);font-size:13px;background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:10px 12px;overflow-x:auto;white-space:pre}
+@media (max-width:860px){.cols{grid-template-columns:1fr}.top h1{font-size:28px}.asof{text-align:left}.wrap{padding:16px 16px 48px}}
+</style></head><body>
+<div class="wrap">
+  <header>
+    <nav class="nav" aria-label="Pages"><a href="../">← MMS screener</a><a href="../agents/">Agent Desk</a><a href="./" aria-current="page">Options</a></nav>
+    <div class="top">
+      <div><h1>MMS <span>Options</span></h1>
+        <p>Option prices, implied volatility and a suggested contract for every US stock in the daily list, built from the MMS setups and the Agent Desk's 2-week calls. Type any US ticker to analyse it.</p></div>
+      <div class="asof"><span class="label">Option quotes as of</span><div class="date" id="asof">—</div><div class="note" id="src"></div></div>
+    </div>
+  </header>
+
+  <div id="status" class="warnbox" hidden></div>
+
+  <section class="panel" aria-labelledby="lkh">
+    <div class="phead"><h2 id="lkh">Analyse a stock</h2><small id="regime"></small></div>
+    <form class="lk" id="lkform" autocomplete="off">
+      <input id="lkin" list="tickers" placeholder="Ticker, e.g. NVDA" spellcheck="false" autocapitalize="characters" style="flex:1 1 220px" aria-label="Ticker">
+      <datalist id="tickers"></datalist>
+      <button type="submit">Analyse</button>
+    </form>
+    <div id="lkmsg" hidden></div>
+  </section>
+
+  <section class="panel" id="detail" hidden aria-live="polite"></section>
+
+  <section class="panel" aria-labelledby="lh">
+    <div class="phead"><h2 id="lh">All stocks</h2><small id="lcount"></small></div>
+    <div class="chips" id="filters" role="group" aria-label="Filter">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="up" aria-pressed="false">Call ideas</button>
+      <button type="button" data-f="down" aria-pressed="false">Put ideas</button>
+      <button type="button" data-f="cheap" aria-pressed="false">Cheap options</button>
+      <button type="button" data-f="dear" aria-pressed="false">Expensive options</button>
+      <button type="button" data-f="earn" aria-pressed="false">Earnings before expiry</button>
+      <button type="button" data-f="liquid" aria-pressed="false">Good liquidity</button>
+    </div>
+    <div class="tscroll" style="max-height:640px;overflow-y:auto"><table id="list"><thead><tr>
+      <th class="s" data-k="t">Stock</th><th class="s" data-k="S">Price</th><th class="s" data-k="bias">View</th><th class="s" data-k="iv30" title="At-the-money implied volatility, ~30 days">IV</th>
+      <th class="s" data-k="ivhv" title="Implied volatility ÷ actual 60-day volatility">IV/HV</th><th class="s" data-k="ivRank" title="Where today's IV sits in its past-year range">IV rank</th>
+      <th class="s" data-k="move2w" title="±1 standard deviation move over 2 weeks implied by option prices">2-wk move</th><th class="s" data-k="pcOI" title="Put / call open interest">P/C</th>
+      <th class="s" data-k="earn">Earnings</th><th class="s" data-k="liquidity">Liquidity</th><th class="s" data-k="kind">Idea</th></tr></thead><tbody></tbody></table></div>
+    <p class="note" id="lnote"></p>
+  </section>
+
+  <section class="panel" aria-labelledby="ch">
+    <div class="phead"><h2 id="ch">Black-Scholes calculator</h2><small>works for any stock and any numbers</small></div>
+    <div class="calc">
+      <label>Type<select id="c_type"><option value="C">Call</option><option value="P">Put</option></select></label>
+      <label>Stock price<input id="c_S" type="number" step="0.01" value="100" inputmode="decimal"></label>
+      <label>Strike<input id="c_K" type="number" step="0.5" value="105" inputmode="decimal"></label>
+      <label>Days to expiry<input id="c_D" type="number" step="1" value="30" inputmode="numeric"></label>
+      <label>Volatility %<input id="c_V" type="number" step="0.5" value="30" inputmode="decimal"></label>
+      <label>Interest rate %<input id="c_R" type="number" step="0.05" value="4" inputmode="decimal"></label>
+      <label>Dividend yield %<input id="c_Q" type="number" step="0.05" value="0" inputmode="decimal"></label>
+      <label>Market price (optional)<input id="c_M" type="number" step="0.01" placeholder="for implied vol" inputmode="decimal"></label>
+    </div>
+    <div class="tiles" id="calcout"></div>
+    <details><summary>How the price is calculated</summary>
+      <p class="note" style="margin-top:8px">Black-Scholes, with S stock price, K strike, T years to expiry, r interest rate, q dividend yield, σ volatility and N() the normal distribution's cumulative probability (Excel: NORM.S.DIST(x, TRUE)).</p>
+      <div class="formula">d1 = [ ln(S/K) + (r − q + σ²/2)·T ] / (σ·√T)
+d2 = d1 − σ·√T
+Call = S·e^(−qT)·N(d1) − K·e^(−rT)·N(d2)
+Put  = K·e^(−rT)·N(−d2) − S·e^(−qT)·N(−d1)
+Delta (call) = e^(−qT)·N(d1)      Chance to finish in the money (call) = N(d2)
+Expected move (±1 s.d.) = S · σ · √T</div>
+      <p class="note">Implied volatility (IV) is the σ that makes the formula match the market price; the page solves for it from each option's mid price. US stock options can be exercised early, so deep in-the-money options can trade slightly above this value.</p>
+    </details>
+  </section>
+
+  <section class="panel" aria-labelledby="gh">
+    <h2 id="gh">Reading this page</h2>
+    <ul class="note" style="padding-left:18px;margin:0;display:flex;flex-direction:column;gap:4px">
+      <li><b>IV</b>: the yearly volatility the option market is pricing in. <b>IV/HV</b> compares it with how much the stock actually moved over 60 days — above about 1.35 options are dear, below about 1.05 they are cheap.</li>
+      <li><b>IV rank</b>: today's IV inside its own past-year range (0 = cheapest, 100 = dearest). It fills in as daily readings build up; until then IV/HV is used.</li>
+      <li><b>2-wk move</b>: the price range the market expects about two times in three over 10 trading days. Compare it with the MMS target: a target far outside it needs luck.</li>
+      <li><b>Idea</b>: from the stock's MMS setup (first) or Agent Desk 2-week call. Cheap options → buy a call/put with delta about 0.6. Expensive options or earnings before expiry → a spread that sells the strike at the target to cut the cost.</li>
+      <li>Chances shown are <b>market-implied</b> (from option prices), not forecasts. An option can lose everything you paid, quickly. This is analysis, not financial advice.</li>
+    </ul>
+  </section>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fx=(x,d=2)=>x==null||!isFinite(x)?'—':(+x).toFixed(d);
+const pc=(x,d=0)=>x==null||!isFinite(x)?'—':(x*100).toFixed(d)+'%';
+const sp=(x,d=1)=>x==null||!isFinite(x)?'—':(x>=0?'+':'')+(x*100).toFixed(d)+'%';
+const usd=x=>x==null||!isFinite(x)?'—':'$'+(+x).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+
+// ---------- Black-Scholes (same maths as src/options.js) ----------
+function ncdf(x){const z=Math.abs(x)/Math.SQRT2,t=1/(1+0.3275911*z);const e=1-(((((1.061405429*t-1.453152027)*t)+1.421413741)*t-0.284496736)*t+0.254829592)*t*Math.exp(-z*z);return x>=0?.5*(1+e):.5*(1-e)}
+const npdf=x=>Math.exp(-x*x/2)/Math.sqrt(2*Math.PI);
+function bs(type,S,K,T,r,s,q=0){const call=type==='C';if(!(T>0)||!(s>0)){const v=Math.max(0,call?S-K:K-S);return{price:v,delta:v>0?(call?1:-1):0,gamma:0,theta:0,vega:0,pITM:v>0?1:0}}
+  const sT=s*Math.sqrt(T),d1=(Math.log(S/K)+(r-q+s*s/2)*T)/sT,d2=d1-sT,dq=Math.exp(-q*T),dr=Math.exp(-r*T);
+  const price=call?S*dq*ncdf(d1)-K*dr*ncdf(d2):K*dr*ncdf(-d2)-S*dq*ncdf(-d1);
+  return{price,d1,d2,delta:call?dq*ncdf(d1):dq*(ncdf(d1)-1),gamma:dq*npdf(d1)/(S*sT),vega:S*dq*npdf(d1)*Math.sqrt(T)/100,
+    theta:(-S*dq*npdf(d1)*s/(2*Math.sqrt(T))+(call?-r*K*dr*ncdf(d2)+q*S*dq*ncdf(d1):r*K*dr*ncdf(-d2)-q*S*dq*ncdf(-d1)))/365,pITM:call?ncdf(d2):ncdf(-d2)}}
+function impliedVol(type,p,S,K,T,r,q=0){if(!(p>0&&T>0))return null;let lo=.005,hi=5;if(bs(type,S,K,T,r,hi,q).price<p||bs(type,S,K,T,r,lo,q).price>p)return null;for(let k=0;k<80;k++){const m=(lo+hi)/2;if(bs(type,S,K,T,r,m,q).price>p)hi=m;else lo=m}return(lo+hi)/2}
+
+// ---------- data ----------
+let D=null,CH=null,FILTER='all',SORT={k:'t',dir:1},CUR=null;
+const GH=(()=>{const m=location.hostname.match(/^([^.]+)\.github\.io$/);const seg=location.pathname.split('/').filter(Boolean);return m&&seg.length?{owner:m[1],repo:seg[0]}:null})();
+const tokGet=()=>{try{return localStorage.getItem('mms_gh_token')||''}catch(e){return ''}};
+async function getJSON(u){const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}
+const embedded=id=>{const e=document.getElementById(id);return e?JSON.parse(e.textContent):null};
+
+async function boot(){
+  try{D=embedded('embedded-us')||await getJSON('data/us.json')}catch(e){D=null}
+  let st=null;try{st=await getJSON('data/status.json')}catch(e){}
+  if(!D){$('#status').hidden=false;$('#status').innerHTML='No option data yet. It is filled in by the <b>Options scan</b> workflow on GitHub (runs on US trading days during market hours). You can still analyse any stock with the GitHub button below, and use the calculator.';$('#lcount').textContent='';}
+  else{
+    $('#asof').textContent=D.asOf;$('#src').textContent=(D.source||'')+(D.generatedAt?' · run '+new Date(D.generatedAt).toISOString().slice(11,16)+' UTC':'');
+    if(D.regime)$('#regime').innerHTML=`Market regime: <b class="${D.regime.label==='Bullish'?'up':D.regime.label==='Neutral'?'':D.regime.label==='Caution'?'warn':'down'}">${esc(D.regime.label)}</b> · risk-free rate ${pc(D.r,2)}`;
+    if(st&&st.asOf>D.asOf){$('#status').hidden=false;$('#status').innerHTML=`The latest options run (${esc(st.asOf)}) got usable data for only ${st.ok} of ${st.total} stocks, so the page still shows ${esc(D.asOf)}.`}
+    const live=D.rows.filter(r=>r.quoteMode==='live').length;
+    if(live<D.rows.length*0.5){$('#status').hidden=false;$('#status').innerHTML='Most quotes in this run were last-trade prices (the US market was closed when it ran), so implied volatility and prices are rougher than usual.'}
+    $('#tickers').innerHTML=D.rows.map(r=>`<option value="${esc(r.t)}">${esc(r.n)}</option>`).join('');
+    renderList();
+  }
+  const h=decodeURIComponent(location.hash.replace(/^#/,'')).toUpperCase();if(h)openStock(h,false);
+}
+
+// ---------- list ----------
+const biasOf=r=>r.idea&&r.idea.kind!=='none'?(r.view?.bias||''):'';
+function keyOf(r,k){switch(k){case'bias':return biasOf(r)==='up'?2:biasOf(r)==='down'?0:1;case'earn':return r.earnings?.beforeExpiry?r.earnings.days:999;case'kind':return r.idea?.kind||'';case'liquidity':return{Good:0,Fair:1,Thin:2}[r.liquidity]??3;default:return r[k]??(typeof r[k]==='string'?'':-1e9)}}
+function renderList(){
+  if(!D)return;
+  let rows=D.rows.filter(r=>FILTER==='all'||(FILTER==='up'&&biasOf(r)==='up')||(FILTER==='down'&&biasOf(r)==='down')||(FILTER==='cheap'&&r.ivLevel==='low')||(FILTER==='dear'&&r.ivLevel==='high')||(FILTER==='earn'&&r.earnings?.beforeExpiry)||(FILTER==='liquid'&&r.liquidity==='Good'));
+  rows.sort((a,b)=>{const x=keyOf(a,SORT.k),y=keyOf(b,SORT.k);return(x<y?-1:x>y?1:0)*SORT.dir});
+  $('#lcount').textContent=`${rows.length} of ${D.rows.length} stocks`;
+  const lv={low:'up',high:'down',normal:''};
+  $('#list tbody').innerHTML=rows.map(r=>{const b=biasOf(r);return`<tr class="row" data-t="${esc(r.t)}" tabindex="0">
+    <td><span class="tk">${esc(r.t)}</span><span class="sub">${esc(r.n)}</span></td><td class="n">${fx(r.S)}</td>
+    <td>${b?`<span class="pill ${b}">${b==='up'?'▲ up':'▼ down'}</span> <span class="mut" style="font-size:12px">${esc(r.view.source)}</span>`:'<span class="mut">—</span>'}</td>
+    <td class="n">${pc(r.iv30,1)}</td><td class="n ${lv[r.ivLevel]||''}">${fx(r.ivhv)}</td><td class="n">${r.ivRank==null?`<span class="mut" title="${r.ivObs} days of history">…</span>`:Math.round(r.ivRank*100)}</td>
+    <td class="n">±${pc(r.move2w,1)}</td><td class="n">${fx(r.pcOI)}</td>
+    <td>${r.earnings?`<span class="${r.earnings.beforeExpiry?'warn':'mut'}">${esc(r.earnings.date.slice(5))}${r.earnings.beforeExpiry?' ⚠':''}</span>`:'<span class="mut">—</span>'}</td>
+    <td class="${r.liquidity==='Thin'?'warn':''}">${esc(r.liquidity)}</td><td>${r.idea?.kind&&r.idea.kind!=='none'?esc(r.idea.kind):'<span class="mut">—</span>'}</td></tr>`}).join('')||'<tr><td colspan="11" class="mut">No stocks match this filter.</td></tr>';
+  $('#lnote').textContent=D.failed?.length?`${D.failed.length} stocks in the daily list had no usable option data and are left out.`:'';
+}
+$('#filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;FILTER=b.dataset.f;$('#filters').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderList()});
+$('#list thead').addEventListener('click',e=>{const th=e.target.closest('th.s');if(!th)return;const k=th.dataset.k;SORT=SORT.k===k?{k,dir:-SORT.dir}:{k,dir:['t','bias'].includes(k)?1:-1};renderList()});
+$('#list tbody').addEventListener('click',e=>{const tr=e.target.closest('tr.row');if(tr)openStock(tr.dataset.t)});
+$('#list tbody').addEventListener('keydown',e=>{const tr=e.target.closest('tr.row');if(tr&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openStock(tr.dataset.t)}});
+
+// ---------- lookup ----------
+$('#lkform').addEventListener('submit',e=>{e.preventDefault();const t=$('#lkin').value.trim().toUpperCase().replace(/\s+/g,'');if(t)openStock(t)});
+function msg(html,cls='okbox'){const m=$('#lkmsg');m.hidden=!html;m.className=cls;m.innerHTML=html||''}
+async function openStock(t,scroll=true){
+  if(!/^[A-Z][A-Z0-9.\-]{0,9}$/.test(t)){msg('Type a US ticker such as NVDA or BRK-B.','warnbox');return}
+  msg('');history.replaceState(null,'','#'+t);
+  const row=D?.rows.find(r=>r.t===t);
+  if(row){if(!CH){try{CH=embedded('embedded-chains')||await getJSON('data/chains.json')}catch(e){CH={chains:{}}}}show(row,CH.chains?.[t],D.asOf,scroll);return}
+  // not in the daily list: an earlier one-off analysis?
+  try{const L=await getJSON('data/lookup/'+encodeURIComponent(t)+'.json');show(L.row,L.chain,L.asOf,scroll,true);
+    offerRun(t,`This analysis is from <b>${esc(L.asOf)}</b> (one-off run). `);return}catch(e){}
+  $('#detail').hidden=true;offerRun(t,`<b>${esc(t)}</b> is not in the daily list (S&amp;P 500, Nasdaq-100, Dow 30 and your watchlist). `);
+}
+function offerRun(t,lead){
+  if(!GH){msg(lead+'One-off analysis runs on GitHub and works on the live site only.','warnbox');return}
+  if(tokGet()){msg(lead+`<button type="button" id="runone">Analyse ${esc(t)} now on GitHub</button> <span class="note">takes about 1–2 minutes</span>`);$('#runone').onclick=()=>runOne(t)}
+  else msg(lead+`To analyse it now, connect GitHub once on the <a href="../watch/">My watchlist</a> page (“Add and remove straight from this page”, token with Contents and Actions read/write), then come back. Or open <a href="https://github.com/${GH.owner}/${GH.repo}/actions/workflows/options.yml" target="_blank" rel="noopener">Actions → Options scan → Run workflow</a> and type the ticker. Adding it to your watchlist puts it in the daily list.`,'warnbox');
+}
+async function gh(path,opt={}){const r=await fetch('https://api.github.com/repos/'+GH.owner+'/'+GH.repo+path,{...opt,headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+tokGet(),...(opt.headers||{})}});
+  if(!r.ok){throw new Error(r.status===401?'GitHub rejected the token (check it has not expired)':r.status===403||r.status===404?'the token cannot run workflows here (it needs Actions: Read and write)':'GitHub error '+r.status)}return r.status===204?null:r.json()}
+async function runOne(t){
+  const b=$('#runone');if(b)b.disabled=true;const t0=Date.now();
+  try{
+    let br='main';try{const j=await gh('');br=j.default_branch||br}catch(e){}
+    await gh('/actions/workflows/options.yml/dispatches',{method:'POST',body:JSON.stringify({ref:br,inputs:{ticker:t}})});
+    msg(`Started on GitHub. Waiting for ${esc(t)}… <span id="waitsec"></span>`);
+    for(let k=0;k<30;k++){
+      await new Promise(r=>setTimeout(r,8000));const w=$('#waitsec');if(w)w.textContent=Math.round((Date.now()-t0)/1000)+'s';
+      try{const f=await gh('/contents/docs/options/data/lookup/'+encodeURIComponent(t)+'.json?ref='+br+'&t='+Date.now());
+        const L=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(f.content.replace(/\n/g,'')),c=>c.charCodeAt(0))));
+        if(Date.parse(L.generatedAt)>t0-60e3){show(L.row,L.chain,L.asOf,true,true);msg(`Done: ${esc(t)} analysed at ${new Date(L.generatedAt).toLocaleTimeString()}.`);return}}catch(e){}
+    }
+    msg(`Still running, or ${esc(t)} has no listed options. Check <a href="https://github.com/${GH.owner}/${GH.repo}/actions/workflows/options.yml" target="_blank" rel="noopener">the Options scan run</a>.`,'warnbox');
+  }catch(e){msg('Could not start it: '+esc(e.message)+'.','warnbox');if(b)b.disabled=false}
+}
+
+// ---------- detail ----------
+function show(r,chain,asOf,scroll,oneOff=false){
+  CUR={r,chain};const id=r.idea||{},b=id.kind&&id.kind!=='none'?r.view?.bias:'';
+  const box=$('#detail');box.hidden=false;
+  const ivTxt=r.ivLevel==='low'?'<span class="up">cheap</span>':r.ivLevel==='high'?'<span class="down">expensive</span>':r.ivLevel?'normal':'—';
+  box.innerHTML=`
+  <div class="phead"><h2>${esc(r.t)} <span class="mut" style="font-weight:500;font-size:16px">${esc(r.n)}</span></h2><small>${oneOff?'one-off analysis · ':''}quotes ${esc(asOf)}${r.quoteMode==='last'?' · last-trade prices':''} · <a href="../agents/#m=us&t=${encodeURIComponent(r.t)}">Agent Desk</a></small></div>
+  <div class="tiles">
+    <div><span class="label">Price</span><span class="v">${usd(r.S)}</span><span class="note">${r.rating?'Desk: '+esc(r.rating):''}${r.mmsSt?' · MMS Stage '+r.mmsSt:''}</span></div>
+    <div><span class="label">Implied vol (30 d)</span><span class="v">${pc(r.iv30,1)}</span><span class="note">options look ${ivTxt}</span></div>
+    <div><span class="label">Actual vol 20 / 60 d</span><span class="v">${pc(r.hv20,0)} / ${pc(r.hv60,0)}</span><span class="note">IV/HV ${fx(r.ivhv)}</span></div>
+    <div><span class="label">IV rank</span><span class="v">${r.ivRank==null?'…':Math.round(r.ivRank*100)}</span><span class="note">${r.ivRank==null?`building: ${r.ivObs||0} of 20 days`:'0 cheapest · 100 dearest'}</span></div>
+    <div><span class="label">Expected move</span><span class="v">±${pc(r.move2w,1)}</span><span class="note">2 weeks · ±${pc(r.moveExp,1)} to ${esc(r.exp30?.date||'')}</span></div>
+    <div><span class="label">ATM straddle</span><span class="v">${r.straddle?usd(r.straddle.price):'—'}</span><span class="note">${r.straddle?`${r.straddle.K} strike · ${pc(r.straddle.pct,1)} of price`:''}</span></div>
+    <div><span class="label">Put / call</span><span class="v">${fx(r.pcOI)}</span><span class="note">open interest · volume ${fx(r.pcVol)}</span></div>
+    <div><span class="label">Earnings</span><span class="v" style="font-size:16px">${r.earnings?esc(r.earnings.date):'—'}</span><span class="note ${r.earnings?.beforeExpiry?'warn':''}">${r.earnings?(r.earnings.beforeExpiry?'before the trade expiry':'after the trade expiry'):''}</span></div>
+  </div>
+  <div class="idea ${b}">
+    <span class="label">Options agent${r.view?` · from the ${esc(r.view.source)}`:''}</span>
+    <h3>${esc(id.title||'No idea')}</h3>
+    ${r.view?.why?`<p class="note" style="margin:0">${esc(r.view.why)}</p>`:''}
+    <p style="margin:0">${esc(id.text||'')}</p>
+    ${id.legs?`<div class="tscroll"><table><thead><tr><th>Leg</th><th>Strike</th><th>Bid</th><th>Ask</th><th>Mid</th><th>IV</th><th>Delta</th><th>Open int.</th></tr></thead><tbody>${id.legs.map(l=>`<tr><td>${l.side==='buy'?'Buy':'Sell'} ${l.type==='C'?'call':'put'}</td><td class="n">${fx(l.K)}</td><td class="n">${fx(l.bid)}</td><td class="n">${fx(l.ask)}</td><td class="n">${fx(l.mid)}</td><td class="n">${pc(l.iv,1)}</td><td class="n">${fx(l.delta)}</td><td class="n">${l.oi??'—'}</td></tr>`).join('')}</tbody></table></div>
+    <div class="tiles">
+      <div><span class="label">Cost / contract</span><span class="v">${usd(id.cost)}</span><span class="note">max loss${id.maxGain!=null?' · max gain '+usd(id.maxGain):''}</span></div>
+      <div><span class="label">Break-even at expiry</span><span class="v">${usd(id.breakeven)}</span><span class="note">${sp(id.bePct)} from today · ${pc(id.pBreakeven)} market-implied chance</span></div>
+      <div><span class="label">At target ${usd(id.target)}</span><span class="v ${id.retTarget>=0?'up':'down'}">${sp(id.retTarget,0)}</span><span class="note">if reached in ${id.horizonDays} days · ${pc(id.pTarget)} implied chance</span></div>
+      <div><span class="label">At stop ${usd(id.stop)}</span><span class="v down">${sp(id.retStop,0)}</span><span class="note">flat price after ${id.horizonDays} days: ${sp(id.retFlat,0)}</span></div>
+      <div><span class="label">Time decay</span><span class="v">${usd(id.thetaDay)}</span><span class="note">per contract per day · delta ${fx(id.delta)}</span></div>
+    </div>`:''}
+    ${id.warn?.length?`<ul>${id.warn.map(w=>`<li>${esc(w)}</li>`).join('')}</ul>`:''}
+  </div>
+  <div class="cols">
+    <div class="panel" style="padding:12px 14px"><div class="phead"><h3>Profit / loss per contract</h3><small>at expiry and after ${id.horizonDays||14} days</small></div><div id="payoff"></div></div>
+    <div class="panel" style="padding:12px 14px"><div class="phead"><h3>Option chain</h3><small>${chain?esc(chain.date)+' · '+chain.dte+' days':'not available'}</small></div>
+      ${chain?chainTable(chain,r,id):'<p class="note">No chain saved for this stock.</p>'}
+      <p class="note">Tap a price to load it into the calculator. Shaded = in the money; outlined = the suggested contract.</p></div>
+  </div>`;
+  payoff(r,id);
+  const atmRow=box.querySelector('.chain tr.atm');if(atmRow){const sc=atmRow.closest('.tscroll');sc.scrollTop=atmRow.offsetTop-sc.clientHeight/2+atmRow.offsetHeight/2;}
+  box.querySelectorAll('td[data-k]').forEach(td=>td.addEventListener('click',()=>toCalc(r,chain,+td.dataset.k,td.dataset.type,+td.dataset.mid)));
+  if(id.legs)toCalc(r,chain,id.legs[0].K,id.legs[0].type,id.legs[0].mid,false);
+  if(scroll)box.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function chainTable(ch,r,id){
+  const S=r.S,atm=ch.rows.reduce((a,x)=>Math.abs(x[0]-S)<Math.abs(a-S)?x[0]:a,ch.rows[0]?.[0]),legs=new Set((id.legs||[]).map(l=>l.type+l.K));
+  const cell=(o,type,K)=>o?`<td class="n ${(type==='C'?K<S:K>S)?'itm':''} ${legs.has(type+K)?'hl':''}" data-k="${K}" data-type="${type}" data-mid="${o[2]??''}" style="cursor:pointer" title="bid ${fx(o[0])} / ask ${fx(o[1])} · IV ${pc(o[3],1)} · OI ${o[5]}">${o[2]!=null?fx(o[2]):'—'}<br><span class="mut" style="font-size:11px">${o[4]!=null?'Δ '+fx(o[4]):''}</span></td>`:'<td class="mut">—</td>';
+  return `<div class="tscroll" style="max-height:440px"><table class="chain"><thead><tr><th>Call mid</th><th>Call IV</th><th style="text-align:center">Strike</th><th>Put IV</th><th>Put mid</th></tr></thead><tbody>${ch.rows.map(x=>`<tr class="${x[0]===atm?'atm':''}">${cell(x[1],'C',x[0])}<td class="n mut">${x[1]?pc(x[1][3],0):''}</td><td class="k num">${fx(x[0])}</td><td class="n mut">${x[2]?pc(x[2][3],0):''}</td>${cell(x[2],'P',x[0])}</tr>`).join('')}</tbody></table></div>`;
+}
+function payoff(r,id){
+  const el=$('#payoff');if(!id.legs){el.innerHTML='<p class="note">No position to chart. Use the calculator for your own idea.</p>';return}
+  const S=r.S,mv=Math.min(0.35,Math.max(0.08,(r.move2w||0.05)*2)),lo=Math.max(S*0.4,Math.min(S*(1-mv),id.stop*0.97,id.target*0.97,id.breakeven*0.97)),hi=Math.min(S*1.8,Math.max(S*(1+mv),id.target*1.03,id.stop*1.03,id.breakeven*1.03));
+  const T=(r.expT?.dte||30)/365,Th=Math.max(0,T-(id.horizonDays||14)/365),iv=r.iv30||0.3,rr=r.r||0.04,q=r.q||0;
+  const pl=(X,t)=>100*(id.legs.reduce((a,l)=>a+(l.side==='buy'?1:-1)*bs(l.type,X,l.K,t,rr,l.iv||iv,q).price,0)-id.debit);
+  const N=120,xs=Array.from({length:N+1},(_,i)=>lo+(hi-lo)*i/N),e=xs.map(x=>pl(x,0)),h=xs.map(x=>pl(x,Th));
+  const ymin=Math.min(...e,...h),ymax=Math.max(...e,...h),W=560,H=260,L=52,R=10,Tp=12,B=28;
+  const X=x=>L+(x-lo)/(hi-lo)*(W-L-R),Y=y=>Tp+(ymax-y)/(ymax-ymin||1)*(H-Tp-B);
+  const path=a=>a.map((y,i)=>(i?'L':'M')+X(xs[i]).toFixed(1)+','+Y(y).toFixed(1)).join('');
+  const band=r.move2w?`<rect x="${X(Math.max(lo,S*(1-r.move2w)))}" y="${Tp}" width="${X(Math.min(hi,S*(1+r.move2w)))-X(Math.max(lo,S*(1-r.move2w)))}" height="${H-Tp-B}" fill="var(--accent-soft)" opacity=".6"/>`:'';
+  const vline=(x,c,t,dy=0)=>x>=lo&&x<=hi?`<line x1="${X(x)}" x2="${X(x)}" y1="${Tp}" y2="${H-B}" stroke="${c}" stroke-dasharray="3 3"/><text x="${X(x)+3}" y="${Tp+10+dy}" style="fill:${c}">${t}</text>`:'';
+  const ticks=[ymin,0,ymax].filter((v,i,a)=>a.indexOf(v)===i);
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Profit or loss of the suggested position across stock prices">
+    ${band}<line x1="${L}" x2="${W-R}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--rule)"/>
+    ${ticks.map(v=>`<text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${v>=0?'+':'−'}$${Math.abs(Math.round(v)).toLocaleString()}</text>`).join('')}
+    ${[lo,(lo+hi)/2,hi].map(v=>`<text x="${X(v)}" y="${H-8}" text-anchor="middle">${fx(v,0)}</text>`).join('')}
+    ${vline(S,'var(--ink)','now')}${vline(id.breakeven,'var(--warn)','break-even',12)}${vline(id.target,'var(--up)','target',24)}${vline(id.stop,'var(--down)','stop',36)}
+    <path d="${path(h)}" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="5 3"/>
+    <path d="${path(e)}" fill="none" stroke="var(--accent)" stroke-width="2.2"/>
+  </svg><p class="note">Solid: at expiry. Dashed: after ${id.horizonDays} days with the same IV. Shaded: the 2-week expected move (±1 s.d.).</p>`;
+}
+
+// ---------- calculator ----------
+const C=k=>$('#c_'+k);
+function toCalc(r,chain,K,type,mid,scroll=true){
+  C('type').value=type;C('S').value=r.S;C('K').value=K;C('D').value=chain?.dte||r.expT?.dte||30;
+  const row=chain?.rows.find(x=>x[0]===K),o=row?.[type==='C'?1:2];
+  C('V').value=((o?.[3]||r.iv30||0.3)*100).toFixed(1);C('R').value=((r.r||0.04)*100).toFixed(2);C('Q').value=((r.q||0)*100).toFixed(2);C('M').value=mid>0?mid:'';
+  calc();if(scroll)$('#calcout').scrollIntoView({behavior:'smooth',block:'center'});
+}
+function calc(){
+  const type=C('type').value,S=+C('S').value,K=+C('K').value,D=+C('D').value,s=+C('V').value/100,r=+C('R').value/100,q=+C('Q').value/100,M=+C('M').value,T=D/365;
+  if(!(S>0&&K>0&&D>=0&&s>0)){$('#calcout').innerHTML='<div><span class="note">Fill in a positive price, strike, days and volatility.</span></div>';return}
+  const g=bs(type,S,K,T,r,s,q),o=bs(type==='C'?'P':'C',S,K,T,r,s,q),iv=M>0?impliedVol(type,M,S,K,T,r,q):null,name=type==='C'?'Call':'Put';
+  $('#calcout').innerHTML=`
+    <div><span class="label">${name} value</span><span class="v">${usd(g.price)}</span><span class="note">${usd(g.price*100)} per contract</span></div>
+    <div><span class="label">${type==='C'?'Put':'Call'} (same strike)</span><span class="v">${usd(o.price)}</span><span class="note">put-call parity check</span></div>
+    <div><span class="label">Delta</span><span class="v">${fx(g.delta,3)}</span><span class="note">$ change per $1 in the stock</span></div>
+    <div><span class="label">Gamma</span><span class="v">${fx(g.gamma,4)}</span><span class="note">change in delta per $1</span></div>
+    <div><span class="label">Theta</span><span class="v">${fx(g.theta,3)}</span><span class="note">$ lost per day (time decay)</span></div>
+    <div><span class="label">Vega</span><span class="v">${fx(g.vega,3)}</span><span class="note">$ per 1-point IV change</span></div>
+    <div><span class="label">Chance in the money</span><span class="v">${pc(g.pITM,1)}</span><span class="note">at expiry, market-implied N(d2)</span></div>
+    <div><span class="label">Expected move</span><span class="v">±${usd(S*s*Math.sqrt(T))}</span><span class="note">±1 s.d. by expiry (${pc(s*Math.sqrt(T),1)})</span></div>
+    <div><span class="label">Break-even</span><span class="v">${usd(type==='C'?K+(M>0?M:g.price):K-(M>0?M:g.price))}</span><span class="note">at expiry, paying ${M>0?'the market price':'model value'}</span></div>
+    ${M>0?`<div><span class="label">Implied vol of ${usd(M)}</span><span class="v">${iv?pc(iv,1):'—'}</span><span class="note">${iv?(iv>s?'market prices it above your vol':'market prices it below your vol'):'below intrinsic value'}</span></div>`:''}`;
+}
+document.querySelectorAll('.calc input,.calc select').forEach(i=>i.addEventListener('input',calc));
+calc();boot();
+</script>
+</body></html>
