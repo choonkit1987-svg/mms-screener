@@ -1,13 +1,13 @@
 {
- "at": "2026-12-28T10:06:40.412Z",
+ "at": "2026-12-29T09:51:13.094Z",
  "ok": true,
- "asOf": "2026-12-27",
+ "asOf": "2026-12-28",
  "message": "",
  "coverage": {
-  "share": 0.99,
-  "fresh": 99,
+  "share": 0.98,
+  "fresh": 98,
   "total": 100,
-  "newest": "2026-12-27"
+  "newest": "2026-12-28"
  },
  "sources": {
   "binance": {
@@ -17,8 +17,8 @@
    "lastError": "HTTP 400"
   },
   "yahoo": {
-   "ok": 27,
-   "fail": 1,
+   "ok": 26,
+   "fail": 2,
    "off": false,
    "lastError": "no data or blocked"
   },
