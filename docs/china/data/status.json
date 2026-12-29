@@ -1,23 +1,23 @@
 {
- "at": "2026-12-28T18:57:45.309Z",
+ "at": "2026-12-29T16:30:27.129Z",
  "ok": true,
- "asOf": "2026-12-28",
+ "asOf": "2026-12-29",
  "message": "",
  "coverage": {
   "share": 0.99,
   "fresh": 297,
   "total": 300,
-  "newest": "2026-12-28"
+  "newest": "2026-12-29"
  },
  "sources": {
   "eastmoney": {
-   "ok": 231,
-   "fail": 8,
+   "ok": 224,
+   "fail": 11,
    "off": true,
    "lastError": "fetch failed"
   },
   "tencent": {
-   "ok": 70,
+   "ok": 77,
    "fail": 0,
    "off": false,
    "lastError": ""
